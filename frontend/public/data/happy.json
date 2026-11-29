@@ -3,12 +3,12 @@
   "artist": "DAY6",
   "album": "Fourever",
   "status": "in_chart",
-  "lastUpdated": "2026-11-29 11:00",
+  "lastUpdated": "2026-11-29 20:00",
   "platforms": {
     "melon_top100": {
-      "rank": 82,
-      "change": -10,
-      "status": "in_chart"
+      "rank": null,
+      "change": 0,
+      "status": "chart_out"
     },
     "melon_hot100": {
       "rank": null,
@@ -16,18 +16,18 @@
       "status": "chart_out"
     },
     "genie": {
-      "rank": 73,
-      "change": 19,
+      "rank": 75,
+      "change": -2,
       "status": "in_chart"
     },
     "bugs": {
-      "rank": 64,
-      "change": 28,
+      "rank": 88,
+      "change": -24,
       "status": "in_chart"
     },
     "vibe": {
       "rank": 81,
-      "change": 1,
+      "change": 0,
       "status": "in_chart"
     },
     "flo": {
