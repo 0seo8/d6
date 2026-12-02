@@ -1,17 +1,17 @@
 {
-  "totalStreams": 126445,
+  "totalStreams": 126446,
   "dailyGrowth": 0,
   "chartPositions": {
-    "melon": 69,
-    "genie": 80,
+    "melon": 68,
+    "genie": 73,
     "bugs": 65,
-    "vibe": 67
+    "vibe": 68
   },
   "youtubeStats": {
-    "views": 126445,
+    "views": 126446,
     "likes": 10039,
     "dailyViews": 0,
     "dailyLikes": 0
   },
-  "lastUpdated": "2026-12-01 22:00"
+  "lastUpdated": "2026-12-02 21:00"
 }
