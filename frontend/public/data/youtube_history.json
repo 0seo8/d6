@@ -1,16 +1,4 @@
 {
-  "2026-12-02 21:00": {
-    "b_Eh-9Jz_L8": {
-      "title": "INSIDE OUT",
-      "views": 126446,
-      "likes": 10039,
-      "viewsDelta1h": 1,
-      "likesDelta1h": 0,
-      "video_id": "b_Eh-9Jz_L8",
-      "link": "https://youtu.be/b_Eh-9Jz_L8",
-      "last_updated": "2026-12-02T21:04:36.327704+09:00"
-    }
-  },
   "2026-12-04 00:00": {
     "b_Eh-9Jz_L8": {
       "title": "INSIDE OUT",
@@ -201,6 +189,18 @@
       "video_id": "b_Eh-9Jz_L8",
       "link": "https://youtu.be/b_Eh-9Jz_L8",
       "last_updated": "2026-12-09T22:58:45.953622+09:00"
+    }
+  },
+  "2026-12-10 13:00": {
+    "b_Eh-9Jz_L8": {
+      "title": "INSIDE OUT",
+      "views": 126455,
+      "likes": 10035,
+      "viewsDelta1h": 0,
+      "likesDelta1h": 0,
+      "video_id": "b_Eh-9Jz_L8",
+      "link": "https://youtu.be/b_Eh-9Jz_L8",
+      "last_updated": "2026-12-10T13:55:23.010464+09:00"
     }
   }
 }
