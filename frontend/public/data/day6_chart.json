@@ -1,11 +1,48 @@
 {
   "artist": "DAY6",
-  "lastUpdated": "2026-12-19 18:00",
+  "lastUpdated": "2026-12-20 00:00",
   "platforms": {
     "melon_top100": {
       "name": "멜론 TOP100",
-      "songs": [],
-      "count": 0
+      "songs": [
+        {
+          "rank": 78,
+          "title": "한 페이지가 될 수 있게",
+          "artist": "DAY6 (데이식스)",
+          "album": "The Book of Us : Gravity",
+          "albumArt": "https://cdnimg.melon.co.kr/cm/album/images/103/07/346/10307346_500.jpg/melon/resize/120/quality/80/optimize",
+          "change": 0,
+          "changeText": "NEW"
+        },
+        {
+          "rank": 82,
+          "title": "예뻤어",
+          "artist": "DAY6 (데이식스)",
+          "album": "Every DAY6 February",
+          "albumArt": "https://cdnimg.melon.co.kr/cm/album/images/100/36/099/10036099_500.jpg/melon/resize/120/quality/80/optimize",
+          "change": 0,
+          "changeText": "NEW"
+        },
+        {
+          "rank": 87,
+          "title": "HAPPY",
+          "artist": "DAY6 (데이식스)",
+          "album": "Fourever",
+          "albumArt": "https://cdnimg.melon.co.kr/cm2/album/images/114/44/397/11444397_20240318115810_500.jpg/melon/resize/120/quality/80/optimize",
+          "change": 0,
+          "changeText": "NEW"
+        },
+        {
+          "rank": 91,
+          "title": "Welcome to the Show",
+          "artist": "DAY6 (데이식스)",
+          "album": "Fourever",
+          "albumArt": "https://cdnimg.melon.co.kr/cm2/album/images/114/44/397/11444397_20240318115810_500.jpg/melon/resize/120/quality/80/optimize",
+          "change": 0,
+          "changeText": "NEW"
+        }
+      ],
+      "count": 4
     },
     "melon_hot100": {
       "name": "멜론 HOT100",
@@ -16,82 +53,64 @@
       "name": "지니",
       "songs": [
         {
-          "rank": 58,
+          "rank": 83,
           "title": "HAPPY",
           "artist": "DAY6 (데이식스)",
           "album": "Fourever",
           "albumArt": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/084/877/280/84877280_1710728168568_1_140x140.JPG/dims/resize/Q_80,0",
-          "change": 5,
-          "changeText": "↑5"
+          "change": -25,
+          "changeText": "↓25"
         },
         {
-          "rank": 61,
+          "rank": 98,
           "title": "한 페이지가 될 수 있게",
           "artist": "DAY6 (데이식스)",
           "album": "The Book of Us : Gravity",
           "albumArt": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/081/244/101/81244101_1563174738943_1_140x140.JPG/dims/resize/Q_80,0",
-          "change": 10,
-          "changeText": "↑10"
-        },
-        {
-          "rank": 84,
-          "title": "예뻤어",
-          "artist": "DAY6 (데이식스)",
-          "album": "Every DAY6 February",
-          "albumArt": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/080/919/666/80919666_1486113823984_1_140x140.JPG/dims/resize/Q_80,0",
-          "change": 0,
-          "changeText": "NEW"
-        },
-        {
-          "rank": 89,
-          "title": "Welcome to the Show",
-          "artist": "DAY6 (데이식스)",
-          "album": "Fourever",
-          "albumArt": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/084/877/280/84877280_1710728168568_1_140x140.JPG/dims/resize/Q_80,0",
-          "change": 0,
-          "changeText": "NEW"
+          "change": -37,
+          "changeText": "↓37"
         }
       ],
-      "count": 4
+      "count": 2
     },
     "bugs": {
       "name": "벅스",
       "songs": [
         {
-          "rank": 47,
-          "title": "한 페이지가 될 수 있게",
-          "artist": "DAY6 (데이식스)",
-          "album": "",
-          "albumArt": "https://image.bugsm.co.kr/album/images/50/202657/20265759.jpg?version=20261029114822",
-          "change": -8,
-          "changeText": "↓8"
-        },
-        {
-          "rank": 81,
+          "rank": 69,
           "title": "Welcome to the Show",
           "artist": "DAY6 (데이식스)",
           "album": "",
           "albumArt": "https://image.bugsm.co.kr/album/images/50/206298/20629850.jpg?version=20261029125445",
-          "change": -2,
-          "changeText": "↓2"
+          "change": 12,
+          "changeText": "↑12"
         },
         {
-          "rank": 86,
-          "title": "HAPPY",
+          "rank": 84,
+          "title": "한 페이지가 될 수 있게",
           "artist": "DAY6 (데이식스)",
           "album": "",
-          "albumArt": "https://image.bugsm.co.kr/album/images/50/206298/20629850.jpg?version=20261029125445",
-          "change": -18,
-          "changeText": "↓18"
+          "albumArt": "https://image.bugsm.co.kr/album/images/50/202657/20265759.jpg?version=20261029114822",
+          "change": -37,
+          "changeText": "↓37"
         },
         {
-          "rank": 87,
+          "rank": 90,
           "title": "예뻤어",
           "artist": "DAY6 (데이식스)",
           "album": "",
           "albumArt": "https://image.bugsm.co.kr/album/images/50/200804/20080494.jpg?version=20261029084613",
-          "change": 3,
-          "changeText": "↑3"
+          "change": -3,
+          "changeText": "↓3"
+        },
+        {
+          "rank": 96,
+          "title": "HAPPY",
+          "artist": "DAY6 (데이식스)",
+          "album": "",
+          "albumArt": "https://image.bugsm.co.kr/album/images/50/206298/20629850.jpg?version=20261029125445",
+          "change": -10,
+          "changeText": "↓10"
         }
       ],
       "count": 4
