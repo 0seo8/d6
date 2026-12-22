@@ -1,6 +1,6 @@
 {
   "artist": "DAY6",
-  "lastUpdated": "2026-12-23 01:00",
+  "lastUpdated": "2026-12-23 06:00",
   "platforms": {
     "melon_top100": {
       "name": "멜론 TOP100",
@@ -11,8 +11,8 @@
           "artist": "DAY6 (데이식스)",
           "album": "The Book of Us : Gravity",
           "albumArt": "https://cdnimg.melon.co.kr/cm/album/images/103/07/346/10307346_500.jpg/melon/resize/120/quality/80/optimize",
-          "change": 4,
-          "changeText": "↑4"
+          "change": 0,
+          "changeText": "-"
         },
         {
           "rank": 68,
@@ -20,8 +20,8 @@
           "artist": "DAY6 (데이식스)",
           "album": "Every DAY6 February",
           "albumArt": "https://cdnimg.melon.co.kr/cm/album/images/100/36/099/10036099_500.jpg/melon/resize/120/quality/80/optimize",
-          "change": 4,
-          "changeText": "↑4"
+          "change": 0,
+          "changeText": "-"
         },
         {
           "rank": 74,
@@ -29,8 +29,8 @@
           "artist": "DAY6 (데이식스)",
           "album": "Fourever",
           "albumArt": "https://cdnimg.melon.co.kr/cm2/album/images/114/44/397/11444397_20240318115810_500.jpg/melon/resize/120/quality/80/optimize",
-          "change": 5,
-          "changeText": "↑5"
+          "change": 0,
+          "changeText": "-"
         },
         {
           "rank": 80,
@@ -38,8 +38,8 @@
           "artist": "DAY6 (데이식스)",
           "album": "Fourever",
           "albumArt": "https://cdnimg.melon.co.kr/cm2/album/images/114/44/397/11444397_20240318115810_500.jpg/melon/resize/120/quality/80/optimize",
-          "change": 5,
-          "changeText": "↑5"
+          "change": 0,
+          "changeText": "-"
         }
       ],
       "count": 4
@@ -63,8 +63,8 @@
           "artist": "DAY6 (데이식스)",
           "album": "",
           "albumArt": "https://image.bugsm.co.kr/album/images/50/200804/20080494.jpg?version=20261029084613",
-          "change": 48,
-          "changeText": "↑48"
+          "change": 0,
+          "changeText": "-"
         },
         {
           "rank": 54,
@@ -72,8 +72,8 @@
           "artist": "DAY6 (데이식스)",
           "album": "",
           "albumArt": "https://image.bugsm.co.kr/album/images/50/202657/20265759.jpg?version=20261029114822",
-          "change": -4,
-          "changeText": "↓4"
+          "change": 0,
+          "changeText": "-"
         },
         {
           "rank": 83,
@@ -81,8 +81,8 @@
           "artist": "DAY6 (데이식스)",
           "album": "",
           "albumArt": "https://image.bugsm.co.kr/album/images/50/206298/20629850.jpg?version=20261029125445",
-          "change": -12,
-          "changeText": "↓12"
+          "change": 0,
+          "changeText": "-"
         },
         {
           "rank": 98,
@@ -90,8 +90,8 @@
           "artist": "DAY6 (데이식스)",
           "album": "",
           "albumArt": "https://image.bugsm.co.kr/album/images/50/206298/20629850.jpg?version=20261029125445",
-          "change": -24,
-          "changeText": "↓24"
+          "change": 0,
+          "changeText": "-"
         }
       ],
       "count": 4
