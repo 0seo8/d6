@@ -1,64 +1,4 @@
 {
-  "2026-12-18 02:00": {
-    "b_Eh-9Jz_L8": {
-      "title": "INSIDE OUT",
-      "views": 126462,
-      "likes": 10035,
-      "viewsDelta1h": 0,
-      "likesDelta1h": 0,
-      "video_id": "b_Eh-9Jz_L8",
-      "link": "https://youtu.be/b_Eh-9Jz_L8",
-      "last_updated": "2026-12-18T02:28:26.017302+09:00"
-    }
-  },
-  "2026-12-18 06:00": {
-    "b_Eh-9Jz_L8": {
-      "title": "INSIDE OUT",
-      "views": 126462,
-      "likes": 10035,
-      "viewsDelta1h": 0,
-      "likesDelta1h": 0,
-      "video_id": "b_Eh-9Jz_L8",
-      "link": "https://youtu.be/b_Eh-9Jz_L8",
-      "last_updated": "2026-12-18T06:39:24.429165+09:00"
-    }
-  },
-  "2026-12-18 10:00": {
-    "b_Eh-9Jz_L8": {
-      "title": "INSIDE OUT",
-      "views": 126462,
-      "likes": 10035,
-      "viewsDelta1h": 0,
-      "likesDelta1h": 0,
-      "video_id": "b_Eh-9Jz_L8",
-      "link": "https://youtu.be/b_Eh-9Jz_L8",
-      "last_updated": "2026-12-18T10:06:18.369419+09:00"
-    }
-  },
-  "2026-12-18 16:00": {
-    "b_Eh-9Jz_L8": {
-      "title": "INSIDE OUT",
-      "views": 126462,
-      "likes": 10035,
-      "viewsDelta1h": 0,
-      "likesDelta1h": 0,
-      "video_id": "b_Eh-9Jz_L8",
-      "link": "https://youtu.be/b_Eh-9Jz_L8",
-      "last_updated": "2026-12-18T16:34:38.445288+09:00"
-    }
-  },
-  "2026-12-18 23:00": {
-    "b_Eh-9Jz_L8": {
-      "title": "INSIDE OUT",
-      "views": 126462,
-      "likes": 10035,
-      "viewsDelta1h": 0,
-      "likesDelta1h": 0,
-      "video_id": "b_Eh-9Jz_L8",
-      "link": "https://youtu.be/b_Eh-9Jz_L8",
-      "last_updated": "2026-12-18T23:40:16.426791+09:00"
-    }
-  },
   "2026-12-19 04:00": {
     "b_Eh-9Jz_L8": {
       "title": "INSIDE OUT",
@@ -405,6 +345,18 @@
       "video_id": "b_Eh-9Jz_L8",
       "link": "https://youtu.be/b_Eh-9Jz_L8",
       "last_updated": "2026-12-25T17:55:55.918228+09:00"
+    }
+  },
+  "2026-12-26 01:00": {
+    "b_Eh-9Jz_L8": {
+      "title": "INSIDE OUT",
+      "views": 126472,
+      "likes": 10031,
+      "viewsDelta1h": 0,
+      "likesDelta1h": -1,
+      "video_id": "b_Eh-9Jz_L8",
+      "link": "https://youtu.be/b_Eh-9Jz_L8",
+      "last_updated": "2026-12-26T01:16:47.033257+09:00"
     }
   }
 }
