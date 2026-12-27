@@ -1,5 +1,5 @@
 {
-  "collectedAtKST": "2026-12-28 02:00",
+  "collectedAtKST": "2026-12-28 06:00",
   "artist": "DAY6",
   "tracks": [
     {
@@ -15,7 +15,7 @@
       "artist": "DAY6 (데이식스)",
       "album": "The Book of Us : Gravity",
       "albumArt": "https://cdnimg.melon.co.kr/cm/album/images/103/07/346/10307346_500.jpg/melon/resize/120/quality/80/optimize",
-      "change": 8
+      "change": 0
     },
     {
       "rank": 72,
@@ -23,7 +23,7 @@
       "artist": "DAY6 (데이식스)",
       "album": "Every DAY6 February",
       "albumArt": "https://cdnimg.melon.co.kr/cm/album/images/100/36/099/10036099_500.jpg/melon/resize/120/quality/80/optimize",
-      "change": 10
+      "change": 0
     },
     {
       "rank": 81,
@@ -31,7 +31,7 @@
       "artist": "DAY6 (데이식스)",
       "album": "Fourever",
       "albumArt": "https://cdnimg.melon.co.kr/cm2/album/images/114/44/397/11444397_20240318115810_500.jpg/melon/resize/120/quality/80/optimize",
-      "change": 8
+      "change": 0
     },
     {
       "rank": 90,
@@ -39,7 +39,7 @@
       "artist": "DAY6 (데이식스)",
       "album": "Fourever",
       "albumArt": "https://cdnimg.melon.co.kr/cm2/album/images/114/44/397/11444397_20240318115810_500.jpg/melon/resize/120/quality/80/optimize",
-      "change": 6
+      "change": 0
     }
   ],
   "melon_hot100": [],
@@ -152,7 +152,7 @@
       "artist": "DAY6 (데이식스)",
       "album": "The Book of Us : Gravity",
       "albumArt": "https://cdnimg.melon.co.kr/cm/album/images/103/07/346/10307346_500.jpg/melon/resize/120/quality/80/optimize",
-      "change": 8
+      "change": 0
     },
     {
       "rank": 72,
@@ -160,7 +160,7 @@
       "artist": "DAY6 (데이식스)",
       "album": "Every DAY6 February",
       "albumArt": "https://cdnimg.melon.co.kr/cm/album/images/100/36/099/10036099_500.jpg/melon/resize/120/quality/80/optimize",
-      "change": 10
+      "change": 0
     },
     {
       "rank": 81,
@@ -168,7 +168,7 @@
       "artist": "DAY6 (데이식스)",
       "album": "Fourever",
       "albumArt": "https://cdnimg.melon.co.kr/cm2/album/images/114/44/397/11444397_20240318115810_500.jpg/melon/resize/120/quality/80/optimize",
-      "change": 8
+      "change": 0
     },
     {
       "rank": 90,
@@ -176,7 +176,7 @@
       "artist": "DAY6 (데이식스)",
       "album": "Fourever",
       "albumArt": "https://cdnimg.melon.co.kr/cm2/album/images/114/44/397/11444397_20240318115810_500.jpg/melon/resize/120/quality/80/optimize",
-      "change": 6
+      "change": 0
     }
   ],
   "genie": [
@@ -186,7 +186,7 @@
       "artist": "DAY6 (데이식스)",
       "album": "The Book of Us : Gravity",
       "albumArt": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/081/244/101/81244101_1563174738943_1_140x140.JPG/dims/resize/Q_80,0",
-      "change": -6
+      "change": 0
     }
   ],
   "bugs": [
@@ -196,7 +196,7 @@
       "artist": "DAY6 (데이식스)",
       "album": "",
       "albumArt": "https://image.bugsm.co.kr/album/images/50/202657/20265759.jpg?version=20261029114822",
-      "change": 23
+      "change": 0
     },
     {
       "rank": 86,
@@ -204,7 +204,7 @@
       "artist": "DAY6 (데이식스)",
       "album": "",
       "albumArt": "https://image.bugsm.co.kr/album/images/50/206298/20629850.jpg?version=20261029125445",
-      "change": -6
+      "change": 0
     },
     {
       "rank": 97,
@@ -212,7 +212,7 @@
       "artist": "DAY6 (데이식스)",
       "album": "",
       "albumArt": "https://image.bugsm.co.kr/album/images/50/206298/20629850.jpg?version=20261029125445",
-      "change": -30
+      "change": 0
     }
   ],
   "vibe": [
