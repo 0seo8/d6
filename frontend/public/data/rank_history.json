@@ -1,80 +1,4 @@
 {
-  "2026-12-26 01:00:00": {
-    "_processed_at": "2026-12-26T01:16:46.955195+09:00",
-    "melon_top100": [
-      {
-        "rank": null,
-        "timestamp": "2026-12-26 01:00:00",
-        "chart_type": "TOP100"
-      }
-    ],
-    "melon_hot100": [
-      {
-        "rank": null,
-        "timestamp": "2026-12-26 01:00:00",
-        "chart_type": "HOT100"
-      }
-    ],
-    "melon": [
-      {
-        "rank": null,
-        "timestamp": "2026-12-26 01:00:00",
-        "chart_type": "HOT100"
-      }
-    ],
-    "genie": [
-      {
-        "rank": null,
-        "timestamp": "2026-12-26 01:00:00"
-      }
-    ],
-    "bugs": [
-      {
-        "rank": 61,
-        "title": "한 페이지가 될 수 있게",
-        "artist": "DAY6 (데이식스)",
-        "timestamp": "2026-12-26 01:00:00"
-      },
-      {
-        "rank": 81,
-        "title": "HAPPY",
-        "artist": "DAY6 (데이식스)",
-        "timestamp": "2026-12-26 01:00:00"
-      },
-      {
-        "rank": 93,
-        "title": "Welcome to the Show",
-        "artist": "DAY6 (데이식스)",
-        "timestamp": "2026-12-26 01:00:00"
-      },
-      {
-        "rank": 100,
-        "title": "예뻤어",
-        "artist": "DAY6 (데이식스)",
-        "timestamp": "2026-12-26 01:00:00"
-      }
-    ],
-    "vibe": [
-      {
-        "rank": 73,
-        "title": "한 페이지가 될 수 있게",
-        "artist": "DAY6(데이식스)",
-        "timestamp": "2026-12-26 01:00:00"
-      },
-      {
-        "rank": 90,
-        "title": "HAPPY",
-        "artist": "DAY6(데이식스)",
-        "timestamp": "2026-12-26 01:00:00"
-      }
-    ],
-    "flo": [
-      {
-        "rank": null,
-        "timestamp": "2026-12-26 01:00:00"
-      }
-    ]
-  },
   "2026-12-26 06:00:00": {
     "_processed_at": "2026-12-26T06:46:43.782705+09:00",
     "melon_top100": [
@@ -2812,6 +2736,102 @@
         "title": "한 페이지가 될 수 있게",
         "artist": "DAY6 (데이식스)",
         "timestamp": "2027-01-01 04:00:00"
+      }
+    ]
+  },
+  "2027-01-01 10:00:00": {
+    "_processed_at": "2027-01-01T10:10:43.176903+09:00",
+    "melon_top100": [
+      {
+        "rank": null,
+        "timestamp": "2027-01-01 10:00:00",
+        "chart_type": "TOP100"
+      }
+    ],
+    "melon_hot100": [
+      {
+        "rank": null,
+        "timestamp": "2027-01-01 10:00:00",
+        "chart_type": "HOT100"
+      }
+    ],
+    "melon": [
+      {
+        "rank": null,
+        "timestamp": "2027-01-01 10:00:00",
+        "chart_type": "HOT100"
+      }
+    ],
+    "genie": [
+      {
+        "rank": 63,
+        "title": "HAPPY",
+        "artist": "DAY6 (데이식스)",
+        "timestamp": "2027-01-01 10:00:00"
+      },
+      {
+        "rank": 73,
+        "title": "한 페이지가 될 수 있게",
+        "artist": "DAY6 (데이식스)",
+        "timestamp": "2027-01-01 10:00:00"
+      },
+      {
+        "rank": 99,
+        "title": "Welcome to the Show",
+        "artist": "DAY6 (데이식스)",
+        "timestamp": "2027-01-01 10:00:00"
+      }
+    ],
+    "bugs": [
+      {
+        "rank": 28,
+        "title": "행운을 빌어 줘",
+        "artist": "원필 (DAY6)",
+        "timestamp": "2027-01-01 10:00:00"
+      },
+      {
+        "rank": 32,
+        "title": "한 페이지가 될 수 있게",
+        "artist": "DAY6 (데이식스)",
+        "timestamp": "2027-01-01 10:00:00"
+      },
+      {
+        "rank": 53,
+        "title": "HAPPY",
+        "artist": "DAY6 (데이식스)",
+        "timestamp": "2027-01-01 10:00:00"
+      },
+      {
+        "rank": 77,
+        "title": "Welcome to the Show",
+        "artist": "DAY6 (데이식스)",
+        "timestamp": "2027-01-01 10:00:00"
+      },
+      {
+        "rank": 86,
+        "title": "예뻤어",
+        "artist": "DAY6 (데이식스)",
+        "timestamp": "2027-01-01 10:00:00"
+      }
+    ],
+    "vibe": [
+      {
+        "rank": null,
+        "timestamp": "2027-01-01 10:00:00"
+      }
+    ],
+    "flo": [
+      {
+        "rank": 89,
+        "title": "한 페이지가 될 수 있게",
+        "artist": "DAY6 (데이식스)",
+        "timestamp": "2027-01-01 10:00:00"
+      },
+      {
+        "rank": 91,
+        "title": "행운을 빌어 줘",
+        "artist": "원필 (DAY6)",
+        "timestamp": "2027-01-01 10:00:00"
       }
     ]
   }
